@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/FigureOut-Labs/.github/blob/main/SECURITY.md
+    about: Please report security problems privately, not as issues.
+  - name: Bring us an idea
+    url: https://figureoutlabs.space/#contact
+    about: Business enquiries and new ideas go through the website.
